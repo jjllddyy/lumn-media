@@ -25,7 +25,7 @@ contract:
   dropping a PNG under the same filename — no app change, it arrives on the next load.
 - A missing file is fine — the tile falls back to the service name.
 
-**Trademarks.** The logos here are the trademarks of the respective broadcasters, used
+**Trademarks.** The logos here are the trademarks of the respective broadcasters and streaming apps, used
 only to identify each service in this personal TV launcher (nominative use). They are
 not covered by this repository's licence and remain the property of their owners. The
 current files were sourced from Wikimedia Commons.
