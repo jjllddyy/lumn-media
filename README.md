@@ -21,13 +21,14 @@ contract:
 
 - Filename is exactly `<serviceId>.png` (the id from the catalogue, e.g.
   `bbc-iplayer.png`, `tf1.png`).
-- **Transparent background**, landscape (the current placeholders are 512×192 RGBA);
-  the tile paints the brand colour behind it.
-- A missing file is fine — the tile falls back to the brand colour + the service name.
+- **Transparent background**; the app shows it on a light card. Replace any by
+  dropping a PNG under the same filename — no app change, it arrives on the next load.
+- A missing file is fine — the tile falls back to the service name.
 
-The files here now are **generated wordmark placeholders**
-(`lumn/android/tools/make-logo-placeholders.py`). Replace any with official brand art
-by dropping a PNG under the same filename — no app change, it arrives on the next load.
+**Trademarks.** The logos here are the trademarks of the respective broadcasters, used
+only to identify each service in this personal TV launcher (nominative use). They are
+not covered by this repository's licence and remain the property of their owners. The
+current files were sourced from Wikimedia Commons.
 
 Updates are published as **signed bundles**; a device verifies the signature
 before applying one, so only authentic updates are ever trusted. A public
