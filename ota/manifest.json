@@ -1,12 +1,12 @@
 {
-  "version": 18,
+  "version": 19,
   "minAppVersionCode": 0,
   "app": {
     "lumn": {
-      "versionCode": 78,
-      "versionName": "0.1.77",
-      "url": "https://raw.githubusercontent.com/jjllddyy/lumn-media/main/ota/lumn-0.1.77.apk",
-      "sha256": "5683b07e0c2d1b5a9efeec454a0687ad4c0b57c8000799e603a688a285d459bb",
+      "versionCode": 80,
+      "versionName": "0.1.79",
+      "url": "https://raw.githubusercontent.com/jjllddyy/lumn-media/main/ota/lumn-0.1.79.apk",
+      "sha256": "1653c55d98e1a1486078ad057b830aca2492738d920a72d043a126f51ad7091f",
       "signerSha256": "f64163236a5734cb964cc52ef6fd52a8b6ce80619f2e062f12a10c77d74cc185"
     }
   }
